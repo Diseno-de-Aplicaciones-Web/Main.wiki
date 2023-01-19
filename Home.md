@@ -1,5 +1,3 @@
-# Main
-
 Grupo Telegram [Deseño de aplicacións web](https://t.me/+VX5ZGOwFOgPACeMm)
 
 [Carpeta pública do curso](https://drive.google.com/drive/folders/1G6HeH6n0AagI5enrcIIx6P14-BurKUJ2?usp=sharing)
